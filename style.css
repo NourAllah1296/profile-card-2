@@ -1,0 +1,195 @@
+/* ---------- Base styles ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eef2f7;
+    color: #202b3c;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---------- Main profile card ---------- */
+#card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 560px;
+    padding: 38px 42px 34px;
+    overflow: hidden;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #e3e9f1;
+    border-radius: 22px;
+    box-shadow: 0 18px 48px rgba(31, 48, 74, 0.12);
+    transition: transform 250ms ease, box-shadow 250ms ease,
+                border-color 250ms ease;
+}
+
+#card:hover {
+    transform: translateY(-6px);
+    border-color: #deb9e2;
+    box-shadow: 0 24px 58px rgba(31, 48, 74, 0.18);
+}
+
+.card-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 7px;
+    background: linear-gradient(90deg, #c939aa, #67b6c7);
+}
+
+/* ---------- Avatar and identity ---------- */
+#avatar {
+    display: block;
+    width: 136px;
+    height: 136px;
+    margin: 4px auto 20px;
+    border: 5px solid #f2cff0;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.identity {
+    width: 100%;
+}
+
+#name {
+    margin: 0;
+    color: #1d2b40;
+    font-size: 29px;
+    line-height: 1.2;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+
+#title {
+    margin: 0;
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* ---------- Bio ---------- */
+#bio {
+    max-width: 430px;
+    margin: 23px 0 25px;
+    color: #596779;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+/* ---------- Skills ---------- */
+.skills-section {
+    width: 100%;
+}
+
+.skills-section h2 {
+    margin: 0 0 13px;
+    color: #27364b;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+#skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#skills li {
+    padding: 8px 13px;
+    color: #6d3d8d;
+    background: #f9f0fb;
+    border: 1px solid #b486e5;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ---------- Profile links ---------- */
+#links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 27px;
+}
+
+#links a {
+    display: inline-block;
+    min-width: 112px;
+    padding: 10px 17px;
+    color: #ffffff;
+    background: #a66fc1;
+    border: 1px solid #5b35ae;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 650;
+    transition: background-color 180ms ease, transform 180ms ease;
+}
+
+#links a:hover {
+    background: #38a48e;
+    transform: translateY(-2px);
+}
+
+/* ---------- Phone layout ---------- */
+@media (max-width: 480px) {
+    body {
+        padding: 22px 14px;
+        align-items: center;
+    }
+
+    #card {
+        max-width: 100%;
+        padding: 32px 20px 27px;
+        border-radius: 18px;
+    }
+
+    #avatar {
+        width: 120px;
+        height: 120px;
+    }
+
+    #name {
+        font-size: 25px;
+    }
+
+    #bio {
+        font-size: 14px;
+    }
+}
+#phone {
+    display: inline-flex;
+    align-items: center;
+    /*gap: 2px;*/
+    background-color: #2568d3;
+    color: white;
+    padding: 1px 5px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 400;
+    transition: 0.3s ease;
+}
+
+#phone:hover {
+    background-color: #38a48e;
+    transform: translateY(-3px);
+}
